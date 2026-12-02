@@ -279,3 +279,6 @@ li {
     opacity: 0.82;
   }
 }
+
+
+.hero-sparkle { display: none !important; }
