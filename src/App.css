@@ -248,3 +248,34 @@ li {
   margin-top: 10px;
   font-size: 15px;
 }
+
+
+.content {
+  position: relative;
+}
+
+.hero-sparkle {
+  position: absolute;
+  z-index: 0;
+  top: 250px;
+  right: 10vw;
+  width: clamp(110px, 13vw, 190px);
+  color: #4f8cff;
+  filter: drop-shadow(0 8px 20px rgba(79, 140, 255, 0.18));
+  pointer-events: none;
+}
+
+.hero-sparkle svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 900px) {
+  .hero-sparkle {
+    top: 155px;
+    right: 3vw;
+    width: 72px;
+    opacity: 0.82;
+  }
+}
