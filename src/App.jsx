@@ -9,7 +9,7 @@ import { siteLinks } from "./siteLinks.js";
 const pageHeader = [
   "$ initializing...",
   "$ ssh judyyang@portfolio",
-  "hello, its Judy",
+  "hello, its Judy"
 ];
 
 function App() {
@@ -57,6 +57,11 @@ function App() {
         <div className={`section-${style}`}>
           <div>
             <TerminalHeader visibleCount={visiblePageHeader} />
+            <div className="hero-sparkle" aria-hidden="true">
+              <svg viewBox="0 0 160 160" role="presentation">
+                <path d="M80 4c8 43 17 52 76 76-59 24-68 33-76 76C72 113 63 104 4 80 63 56 72 47 80 4Z" fill="currentColor" />
+              </svg>
+            </div>
             <div className="desc">
               <ul>
                 <li>Computer Science student at the University of Waterloo</li>
