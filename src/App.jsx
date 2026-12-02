@@ -57,15 +57,10 @@ function App() {
         <div className={`section-${style}`}>
           <div>
             <TerminalHeader visibleCount={visiblePageHeader} />
-            <div className="hero-sparkle" aria-hidden="true">
-              <svg viewBox="0 0 160 160" role="presentation">
-                <path d="M80 4c8 43 17 52 76 76-59 24-68 33-76 76C72 113 63 104 4 80 63 56 72 47 80 4Z" fill="currentColor" />
-              </svg>
-            </div>
             <div className="desc">
               <ul>
-                <li>Computer Science student at the University of Waterloo</li>
-                <li>lover of bikes & flaneuring around cities</li>
+                <li>Computer Science graduate from the University of <a href="https://cs.uwaterloo.ca/" target="_blank" rel="noreferrer">Waterloo</a></li>
+                <li>love biking & flaneuring around cities</li>
                 <li>
                   fueled by <span style={{ color: "#f5ad42", fontWeight: "bold" }}>mangos</span> +{" "}
                   <span style={{ color: "#d64a31", fontWeight: "bold" }}>tajin</span>
@@ -132,7 +127,7 @@ function App() {
           <div>
             <div className="work_div">
               <Work
-                header="AWS"
+                header="Whatnot" position="Software Engineer" desc="new grad" /> <Work header="AWS"
                 position="Software Engineering Intern"
                 desc="Helping many database clusters speak as one CDC stream by using distributed-transaction markers, watermarks, and commit timestamps to produce a single ordered binlog output."
                 url={siteLinks.experience.aws}
